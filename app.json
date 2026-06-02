@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Radar Scanner",
+    "slug": "radar-scanner",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "radarscanner",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.teeqp13.radarscanner",
+      "buildNumber": "1"
+    },
+    "android": {
+      "package": "com.teeqp13.radarscanner",
+      "versionCode": 1
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "extra": {
+      "eas": {}
+    }
+  }
+}
